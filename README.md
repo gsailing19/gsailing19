@@ -1,4 +1,4 @@
-### Hi, I'm Hang (`gsailing19`)
+### Hi, I'm `gsailing19`
 
 Solo indie builder shipping **Rust**, **Swift**, and **TypeScript** developer tools, MCP servers, web apps, and native iOS products.
 
